@@ -1,0 +1,50 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "standardization",
+    "source": "fruits_zip",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 1000000342,
+      "width": 303,
+      "height": 215,
+      "file_name": "18c14a1a-e886-45d6-aa61-70b1df60d966___112.jpg",
+      "size": 9338,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "112.jpg"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3000000343,
+      "image_id": 1000000342,
+      "category_id": 2000000002,
+      "segmentation": [],
+      "area": 65145.0,
+      "bbox": [
+        0,
+        0,
+        303.0,
+        215.0
+      ],
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000002,
+      "name": "banana",
+      "supercategory": "fruit"
+    }
+  ]
+}

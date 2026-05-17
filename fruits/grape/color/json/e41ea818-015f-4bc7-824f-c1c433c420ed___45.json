@@ -1,0 +1,50 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "standardization",
+    "source": "fruits_zip",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 1000000758,
+      "width": 205,
+      "height": 319,
+      "file_name": "e41ea818-015f-4bc7-824f-c1c433c420ed___45.jpg",
+      "size": 15260,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "45.jpg"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3000000759,
+      "image_id": 1000000758,
+      "category_id": 2000000003,
+      "segmentation": [],
+      "area": 65395.0,
+      "bbox": [
+        0,
+        0,
+        205.0,
+        319.0
+      ],
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000003,
+      "name": "grape",
+      "supercategory": "fruit"
+    }
+  ]
+}

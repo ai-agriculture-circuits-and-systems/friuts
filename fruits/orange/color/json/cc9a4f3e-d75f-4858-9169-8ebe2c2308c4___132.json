@@ -1,0 +1,50 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "standardization",
+    "source": "fruits_zip",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 1000000906,
+      "width": 283,
+      "height": 230,
+      "file_name": "cc9a4f3e-d75f-4858-9169-8ebe2c2308c4___132.jpg",
+      "size": 8976,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "132.jpg"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3000000907,
+      "image_id": 1000000906,
+      "category_id": 2000000004,
+      "segmentation": [],
+      "area": 65090.0,
+      "bbox": [
+        0,
+        0,
+        283.0,
+        230.0
+      ],
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000004,
+      "name": "orange",
+      "supercategory": "fruit"
+    }
+  ]
+}

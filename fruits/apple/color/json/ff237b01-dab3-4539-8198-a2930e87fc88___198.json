@@ -1,0 +1,50 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "standardization",
+    "source": "fruits_zip",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 1000000259,
+      "width": 248,
+      "height": 263,
+      "file_name": "ff237b01-dab3-4539-8198-a2930e87fc88___198.jpg",
+      "size": 9762,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "198.jpg"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3000000260,
+      "image_id": 1000000259,
+      "category_id": 2000000001,
+      "segmentation": [],
+      "area": 65224.0,
+      "bbox": [
+        0,
+        0,
+        248.0,
+        263.0
+      ],
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000001,
+      "name": "apple",
+      "supercategory": "fruit"
+    }
+  ]
+}

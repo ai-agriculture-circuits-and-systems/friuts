@@ -1,0 +1,50 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "standardization",
+    "source": "fruits_zip",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 1000001084,
+      "width": 216,
+      "height": 302,
+      "file_name": "ddf70633-7ff0-460d-a92d-a0a0487b9c2e___121.jpg",
+      "size": 11813,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "121.jpg"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3000001085,
+      "image_id": 1000001084,
+      "category_id": 2000000005,
+      "segmentation": [],
+      "area": 65232.0,
+      "bbox": [
+        0,
+        0,
+        216.0,
+        302.0
+      ],
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000005,
+      "name": "pear",
+      "supercategory": "fruit"
+    }
+  ]
+}
